@@ -22,7 +22,8 @@ A quick summary of our code style for the impatient
 ### Javascript
 
    * 1TBS brace styling 
-     - `{` goes on end of block def line)
+     - `{` goes on end of block def line
+     - `}` on own line, aligned with block
      - Don't skimp on braces for single-line statements
      - cuddle else
      - space before brace
