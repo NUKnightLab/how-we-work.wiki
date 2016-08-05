@@ -1,1 +1,7 @@
-Welcome to the tools-and-techniques wiki!
+# KnightLab Tools & Techniques
+
+## Contents
+
+ * [Coding Standards](https://github.com/NUKnightLab/tools-and-techniques/wiki/Coding-standards)
+   - [Javascript](https://github.com/NUKnightLab/tools-and-techniques/wiki/Coding-standards:-Javascript)
+   - [Python](https://github.com/NUKnightLab/tools-and-techniques/wiki/Coding-standards:-Python)
