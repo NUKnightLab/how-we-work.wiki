@@ -1,0 +1,1 @@
+Python PEP 8 -- Style Guide for Python Code PEP 20 -- the Zen of Python David Goodger's Code like a Pythonista: Idiomatic Python Kenneth Reitz's The Hitchhiker's Guide to Python
