@@ -16,7 +16,7 @@ A quick summary of our code style for the impatient
 
 # KnightLab Coding Conventions
 
- * Python [Python](https://github.com/NUKnightLab/tools-and-techniques/wiki/Coding-conventions:-Python)
+ * [Python](https://github.com/NUKnightLab/tools-and-techniques/wiki/Coding-conventions:-Python)
  * [Javascript](https://github.com/NUKnightLab/tools-and-techniques/wiki/Coding-conventions:-Javascript)
 
 # Old notes from Box
