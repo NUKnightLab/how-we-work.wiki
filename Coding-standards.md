@@ -6,7 +6,10 @@ A quick summary of our code style for the impatient
 
    - 4-space, soft-tab indents
    - 80-character line lengths where practical
-   - variables: prefer words to abbreviations to single letters, except when the variable is "throw-away" as in loops
+   - naming:
+     * variables
+       - prefer words to abbreviations to single letters
+       - exceptions for "throw-aways" (e.g. i,j loops)
    - only begin with lowercase letters or _, except for class names
 
 How to handle acronyms like HTML, PDF, URL ?
@@ -14,15 +17,17 @@ How to handle acronyms like HTML, PDF, URL ?
  * Python
 
    - PEP8
-   - snake_case variables, functions, and methods
-   - PascalCase classes
-   - avoid name-mangled dunder privates. In general, use dunders only for conventional and language-specific cases (__init__, __pycache__, etc.)
+   - naming
+     * snake_case variables, functions, and methods
+     * PascalCase classes
+     * avoid name-mangled dunder privates. In general, use dunders only for conventional and language-specific cases (__init__, __pycache__, etc.)
 
  * Javascript
 
    - 1TBS brace styling (`{` goes on end of block def line) with no skimping on braces for single-line statements
-   - camelCase functions and variables
-   - PascalCase functions (?) and classes (um?) # TODO: this needs attention
+   - naming
+     * camelCase functions and variables
+     * PascalCase functions (?) and classes (um?) # TODO: this needs attention
 
 # KnightLab Coding Standards
 
