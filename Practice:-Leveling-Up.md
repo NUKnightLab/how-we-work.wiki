@@ -9,6 +9,8 @@ A few thoughts on the question "how do I take my coding/dev/engineering skills t
  * build-tools
  * environment/dependency management
  * what is your stack? do you know how to deploy it into the real world?
+ * documentation tools
+ * Lint tools
 
 ## Read more code
 
