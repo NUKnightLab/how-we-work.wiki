@@ -7,10 +7,9 @@ A quick summary of our code style for the impatient
    - 4-space, soft-tab indents
    - 80-character line lengths where practical
    - naming:
-     * variables: Prefer words to abbreviations to single letters. Exceptions for "throw-aways" (e.g. i,j loops)
+     * prefer words to abbreviations to single letters. Exceptions for "throw-away" variables (e.g. i,j loops)
      * only begin with lowercase letters or _, except for class names
-
-How to handle acronyms like HTML, PDF, URL ?
+     * TODO: How to handle acronyms like HTML, PDF, URL ?
 
  * Python
 
@@ -32,12 +31,45 @@ How to handle acronyms like HTML, PDF, URL ?
  * [Python](https://github.com/NUKnightLab/tools-and-techniques/wiki/Coding-standards:-Python)
  * [Javascript](https://github.com/NUKnightLab/tools-and-techniques/wiki/Coding-standards:-Javascript)
 
+## Categories of concern
+
+ * Indent style conventions
+ * spaces or tabs. Use soft tabs
+ * brace placement
+ * Line length conventions
+ * Naming conventions
+
 ## General principles
 
  * Defer to community coding standards when possible
  * use [EditorConfig](http://editorconfig.org/) where possible
  * practice a general code review process
+ * avoid premature optimization
+ * maintain clarity about scoping, encapsulation, and general separation of concerns
+ * keep code blocks readable and cohesive
+ * clarity over cleverness
 
+## Rules of thumb
+
+ * functions no longer than about 20 lines
+
+## Comments on Commenting
+
+ * Write block-level comments for modules, functions, and classes
+   - consider documenting blocks before writing the code to be sure your intentions are clear
+   - Use JS Doc for javascript block-level docs
+ * As much as possible, the code is the comment. The primary exception is block-level comments
+ * If you are over-commenting or code is not understandable w/o extensive comments:
+   - re-evaulate variable and function names
+   - refactor to more focused, cohesive code blocks
+ * Keep comments accurate. Outdated comments are crazy-making
+
+## Programming practices
+
+ * Git - when to branch, commit, pull request
+ * commit messages - utilize # and @
+ * Rebase vs Merging. Do we want merge commits? 
+ * Squashing commits and making sure commits are tied to features, bugs etc
 
 ## Resources/References
 
@@ -65,46 +97,6 @@ Comment docs. JS Docs: http://usejsdoc.org/
  * (OOCSS) [Object-Oriented CSS](https://github.com/stubbornella/oocss/wiki)
  * (BEM) [BEM](http://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/)
  * (SMACSS) [SMACSS](https://smacss.com/) 
-
-
-## Categories of concern (source: Wikipedia)
-
- * Indent style conventions
- * spaces or tabs. Use soft tabs
- * brace placement
- * Line length conventions
- * Naming conventions
-
-## Commenting code
-
-If your code needs a lot of comments, step back and consider if you've chosen suitable variable and function names. Also, if you feel the need to comment about what a big block of code does, that's a good hint that you should pull it out into a function with a meaningful name with a function-level document
-Consider writing comments for modules, classes and functions before you write the code, to make sure your intentions are clear
-
-Keep comments accurate. Outdated comments are crazy-making
-
-JS Doc for javascript documentation 
-
-## Programming practices
-
-Git - when to branch, commit, pull request
-commit messages - utilize # and @
-Rebase vs Merging. Do we want merge commits? 
-Squashing commits and making sure commits are tied to features, bugs etc
-
-## Programming principles
-
-avoid premature optimization
-maintain clarity about separation of concerns. 
-
-
-## Programming rules of thumb
-
-if your function is longer than about  20 lines, it should probably be more than one function
-
-## Programming style conventions
-
-clarity before cleverness
-
 
 
 
