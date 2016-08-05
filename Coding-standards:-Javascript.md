@@ -1,3 +1,3 @@
-4 space indents
-1TBS
-[JS Docs](http://usejsdoc.org/)
+ * 4 space indents
+ * 1TBS for braces
+ * [JS Docs](http://usejsdoc.org/)
