@@ -6,6 +6,8 @@ A quick summary of our code style for the impatient
 
    * 4-space, soft-tab indents
    * 80-character line lengths where practical
+   * no trailing whitespace
+   * blank lines between major blocks (functions, modules, classes) but not generally within them
    * naming:
      - prefer words to abbreviations to single letters. Exceptions for "throw-away" variables (e.g. i,j loops)
      - only begin with lowercase letters or _, except for class names
