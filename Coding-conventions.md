@@ -1,3 +1,26 @@
+# TL;DR
+
+A quick summary of our code style for the impatient
+
+ * All languages
+
+   - 4-space, soft-tab indents
+
+ * Python
+
+   - PEP8
+
+ * Javascript
+
+   - 1TBS brace styling (`{` goes on end of block def line) with no skimping on braces for single-line statements
+
+# KnightLab Coding Conventions
+
+ * Python [Python](https://github.com/NUKnightLab/tools-and-techniques/wiki/Coding-conventions:-Python)
+ * [Javascript](https://github.com/NUKnightLab/tools-and-techniques/wiki/Coding-conventions:-Javascript)
+
+# Old notes from Box
+
 As more people are involved in creating and maintaining code for Knight Lab, coding conventions will improve our ability to move between projects and tasks. 
 
 This is a DRAFT document documenting our coding standards.
