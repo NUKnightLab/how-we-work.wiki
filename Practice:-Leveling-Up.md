@@ -25,8 +25,9 @@ Ideas:
 
 ## Learn about patterns
 
- * The Gang-of-four Design Patterns book: https://en.wikipedia.org/wiki/Design_Patterns
- * Addy Osmani's Learning Javascript Design Patterns https://addyosmani.com/resources/essentialjsdesignpatterns/book/
+ * [The Gang-of-four Design Patterns book](https://en.wikipedia.org/wiki/Design_Patterns)
+ * Addy Osmani's [Learning Javascript Design Patterns](https://addyosmani.com/resources/essentialjsdesignpatterns/book/)
+ * [GRASP Patterns](https://en.wikipedia.org/wiki/GRASP_(object-oriented_design))
 
 ## Learn a new programming language
 
@@ -78,6 +79,6 @@ It will change the way you approach coding even when you are not writing tests f
    - Low Coupling
    - Polymorphism
    - Protected Variations
- * Design patters (see Gamma et al, aka GoF)
+ * Design patterns (see Gamma et al, aka GoF)
  * TDD
  * Refactoring
