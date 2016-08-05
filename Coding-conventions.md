@@ -1,4 +1,4 @@
-# TL;DR
+## TL;DR
 
 A quick summary of our code style for the impatient
 
@@ -20,10 +20,6 @@ A quick summary of our code style for the impatient
  * [Javascript](https://github.com/NUKnightLab/tools-and-techniques/wiki/Coding-conventions:-Javascript)
 
 # Old notes from Box
-
-As more people are involved in creating and maintaining code for Knight Lab, coding conventions will improve our ability to move between projects and tasks. 
-
-This is a DRAFT document documenting our coding standards.
 
 First, as a general principle, we should defer to community coding standards. Where not otherwise specified, we adhere to these as baselines. (Note that while this is in draft, there are probably candidate references below which we'll omit.) (Also, it's ok to disagree with things in these. But we should collectively discuss cases where we want to go against a recommendation, and only do it if we have consensus. We should also make clear in our own style guides cases where we are deliberately going counter to one of our reference guides.)
 
