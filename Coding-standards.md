@@ -14,10 +14,10 @@ A quick summary of our code style for the impatient
 
    - 1TBS brace styling (`{` goes on end of block def line) with no skimping on braces for single-line statements
 
-# KnightLab Coding Conventions
+# KnightLab Coding Standards
 
- * [Python](https://github.com/NUKnightLab/tools-and-techniques/wiki/Coding-conventions:-Python)
- * [Javascript](https://github.com/NUKnightLab/tools-and-techniques/wiki/Coding-conventions:-Javascript)
+ * [Python](https://github.com/NUKnightLab/tools-and-techniques/wiki/Coding-standards:-Python)
+ * [Javascript](https://github.com/NUKnightLab/tools-and-techniques/wiki/Coding-standards:-Javascript)
 
 # Old notes from Box
 
