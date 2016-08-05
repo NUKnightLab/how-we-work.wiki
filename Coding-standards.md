@@ -53,7 +53,9 @@ A quick summary of our code style for the impatient
 
 ## Rules of thumb
 
- * functions no longer than about 20 lines
+ * functions about 20 lines max
+ * lines about 80 characters max
+ * code reviews/PRs in the 100 to 300 line range
 
 ## Comments on Commenting
 
