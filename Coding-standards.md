@@ -28,6 +28,8 @@ A quick summary of our code style for the impatient
 
 # KnightLab Coding Standards
 
+## Language-specific guidelines
+
  * [Python](https://github.com/NUKnightLab/tools-and-techniques/wiki/Coding-standards:-Python)
  * [Javascript](https://github.com/NUKnightLab/tools-and-techniques/wiki/Coding-standards:-Javascript)
 
