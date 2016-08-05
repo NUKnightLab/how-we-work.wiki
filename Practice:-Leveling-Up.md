@@ -94,5 +94,5 @@ It will change the way you approach coding even when you are not writing tests f
 
 ## Books on becoming a better programmer
 
- * The Pragmatic Programmer. Andrew Hunt & Dave Thomas. Sort of the "original" pragmatic book - from PragDave himeself
+ * The Pragmatic Programmer. Andrew Hunt & Dave Thomas. Sort of the "original" pragmatic book - from PragDave himself
  * The Passionate Programmer. Chad Fowler.
