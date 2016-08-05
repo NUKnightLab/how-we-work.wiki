@@ -6,6 +6,9 @@ A few thoughts on the question "how do I take my coding/dev/engineering skills t
 
  * editor/IDE
  * how well do you know the databases (and respective query languages) that you code against?
+ * build-tools
+ * environment/dependency management
+ * what is your stack? do you know how to deploy it into the real world?
 
 ## Read more code
 
