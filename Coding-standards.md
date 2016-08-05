@@ -7,9 +7,7 @@ A quick summary of our code style for the impatient
    - 4-space, soft-tab indents
    - 80-character line lengths where practical
    - naming:
-     * variables
-       - prefer words to abbreviations to single letters
-       - exceptions for "throw-aways" (e.g. i,j loops)
+     * variables: Prefer words to abbreviations to single letters. Exceptions for "throw-aways" (e.g. i,j loops)
      * only begin with lowercase letters or _, except for class names
 
 How to handle acronyms like HTML, PDF, URL ?
