@@ -10,7 +10,7 @@ A quick summary of our code style for the impatient
      * variables
        - prefer words to abbreviations to single letters
        - exceptions for "throw-aways" (e.g. i,j loops)
-   - only begin with lowercase letters or _, except for class names
+     * only begin with lowercase letters or _, except for class names
 
 How to handle acronyms like HTML, PDF, URL ?
 
