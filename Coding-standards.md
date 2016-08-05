@@ -21,7 +21,7 @@ A quick summary of our code style for the impatient
 
 ### Javascript
 
-   * 1TBS brace styling (`{` goes on end of block def line) with no skimping on braces for single-line statements
+   * 1TBS brace styling (`{` goes on end of block def line).Don't skimp on braces for single-line statements
    * naming
      - camelCase functions and variables
      - PascalCase functions (?) and classes (um?) # TODO: this needs attention
