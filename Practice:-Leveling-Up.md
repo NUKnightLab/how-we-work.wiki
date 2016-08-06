@@ -99,6 +99,7 @@ It will change the way you approach coding even when you are not writing tests f
  * Design patterns (see Gamma et al, aka GoF)
  * TDD
  * Refactoring
+ * vertical slices / "thin" slicing
 
 ## "Deliberate Practice" ideas and resources
 
