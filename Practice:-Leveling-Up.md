@@ -28,6 +28,13 @@ Ideas:
  * look into how a specific ORM maps the object-model into relational queries
  * how does your favorite templating language work?
 
+
+## Write more code
+
+ * Contribute to an open source project
+ * Contribute an add-on, package, module, plugin, etc. for an open-source project
+ * Start your own open source project
+
 ## Learn about patterns
 
  * [The Gang-of-four Design Patterns book](https://en.wikipedia.org/wiki/Design_Patterns)
