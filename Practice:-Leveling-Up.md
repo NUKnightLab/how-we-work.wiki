@@ -35,6 +35,11 @@ Ideas:
  * Contribute an add-on, package, module, plugin, etc. for an open-source project
  * Start your own open source project
 
+### Write code that people will find and use
+
+ * keep it in GitHub
+ * write a package to submit to Django packages
+
 ## Learn about patterns
 
  * [The Gang-of-four Design Patterns book](https://en.wikipedia.org/wiki/Design_Patterns)
