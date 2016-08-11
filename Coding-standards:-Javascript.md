@@ -12,7 +12,7 @@
 e.g.
 
 ```
-if (someBoolean) {
+if (someCondition) {
     doSomething();
 }
 ```
