@@ -1,7 +1,7 @@
-Keep your commit messages simple and succinct. Concise, frequent, descriptive comments as a rule.
+Keep your commit messages simple and succinct
 
+ * Concise, frequent, descriptive comments as a rule
  * A single line no more than 50 characters
- * Capitalize first letter. No period at the end
 
 If you must have a longer message:
 
