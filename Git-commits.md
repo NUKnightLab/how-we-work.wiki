@@ -1,0 +1,10 @@
+Keep your commit messages simple and succinct.
+
+ * A single line no more than 50 characters
+ * Capitalize first letter. No period at the end
+
+If you must have a longer message:
+
+ * Separate the body from the subject with a blank line
+ * Wrap body at 72 characters
+ * Describe _what_ and _why_ vs. _how_
